@@ -1,0 +1,10 @@
+name: hicogs
+channels:
+  - defaults
+dependencies:
+  - python=3.8.20
+  - pip=24.2
+  - pip:
+      - --extra-index-url https://download.pytorch.org/whl/cu121
+      - --find-links https://data.pyg.org/whl/torch-2.1.0+cu121.html
+      - -r requirements.txt

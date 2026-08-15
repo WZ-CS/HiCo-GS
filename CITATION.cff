@@ -1,0 +1,36 @@
+cff-version: 1.2.0
+message: "If you use HiCo-GS in your research, please cite our ACM MM 2026 paper."
+title: "HiCo-GS"
+type: software
+authors:
+  - family-names: Zhang
+    given-names: Wei
+  - family-names: Yu
+    given-names: Shengkai
+  - family-names: Gong
+    given-names: Shiqiang
+  - family-names: Zhang
+    given-names: Qi
+  - family-names: Li
+    given-names: Qiang
+  - family-names: Wang
+    given-names: Qi
+preferred-citation:
+  type: conference-paper
+  title: "HiCo-GS: Hierarchical Context Aggregation and Geometric Consistency for Octree Gaussian Splatting"
+  authors:
+    - family-names: Zhang
+      given-names: Wei
+    - family-names: Yu
+      given-names: Shengkai
+    - family-names: Gong
+      given-names: Shiqiang
+    - family-names: Zhang
+      given-names: Qi
+    - family-names: Li
+      given-names: Qiang
+    - family-names: Wang
+      given-names: Qi
+  collection-title: "Proceedings of the 34th ACM International Conference on Multimedia"
+  year: 2026
+  doi: 10.1145/3767308.3836546

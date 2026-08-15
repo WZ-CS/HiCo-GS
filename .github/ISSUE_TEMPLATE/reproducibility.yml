@@ -1,0 +1,33 @@
+name: Reproducibility report
+description: Report a metric or training discrepancy from the paper configuration.
+title: "[Reproducibility]: "
+labels: [reproducibility]
+body:
+  - type: input
+    id: dataset
+    attributes:
+      label: Dataset and scene
+    validations:
+      required: true
+  - type: textarea
+    id: command
+    attributes:
+      label: Exact command
+      render: shell
+    validations:
+      required: true
+  - type: textarea
+    id: result
+    attributes:
+      label: Observed result
+      description: Include iteration, split, PSNR/SSIM/LPIPS or geometry metrics.
+    validations:
+      required: true
+  - type: textarea
+    id: environment
+    attributes:
+      label: Environment and hardware
+      description: Include world size, GPU model, CUDA/driver, and environment-check output.
+      render: text
+    validations:
+      required: true

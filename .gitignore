@@ -1,0 +1,42 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Native builds
+build/
+dist/
+*.o
+*.so
+*.a
+
+# Environments and editors
+.env
+.venv/
+.idea/
+.vscode/
+*.swp
+
+# Experiments and datasets
+data/
+datasets/
+output/
+outputs/
+logs/
+wandb/
+*.pth
+*.pt
+*.ckpt
+*.ply
+
+# Local planning records (never part of the public release)
+task_plan.md
+findings.md
+progress.md
+
+# OS files
+.DS_Store
+Thumbs.db
